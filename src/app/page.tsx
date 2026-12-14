@@ -214,7 +214,7 @@ export default function Home() {
               onMouseLeave={() => {
                 setIsHovering(false);
               }}
-              href="/cv/resume1.pdf"
+              href="/cv/MLL_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               style={{ fontFamily: 'Bradley Hand, cursive' }}
